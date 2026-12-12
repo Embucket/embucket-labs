@@ -1,58 +1,58 @@
-[0m04:05:05  Running with dbt=1.9.8
-[0m04:05:05  Registered adapter: snowflake=1.9.1
-[0m04:05:06  Found 29 models, 120 data tests, 3 seeds, 2 operations, 8 sources, 768 macros
-[0m04:05:06  
-[0m04:05:06  Concurrency: 4 threads (target='embucket')
-[0m04:05:06  
-[0m04:05:07  1 of 1 START hook: snowplow_web.on-run-start.0 ................................. [RUN]
-[0m04:05:07  1 of 1 OK hook: snowplow_web.on-run-start.0 .................................... [[32mOK[0m in 0.02s]
-[0m04:05:07  
-[0m04:05:07  1 of 29 START sql incremental model public_snowplow_manifest_snowplow_manifest.snowplow_web_base_quarantined_sessions  [RUN]
-[0m04:05:07  2 of 29 START sql incremental model public_snowplow_manifest_snowplow_manifest.snowplow_web_incremental_manifest  [RUN]
-[0m04:05:07  1 of 29 OK created sql incremental model public_snowplow_manifest_snowplow_manifest.snowplow_web_base_quarantined_sessions  [[32m02000 1[0m in 0.42s]
-[0m04:05:07  2 of 29 OK created sql incremental model public_snowplow_manifest_snowplow_manifest.snowplow_web_incremental_manifest  [[32m02000 1[0m in 0.42s]
-[0m04:05:07  3 of 29 START sql table model public_snowplow_manifest_scratch.snowplow_web_base_new_event_limits  [RUN]
-[0m04:05:07  04:05:07 + Snowplow: No data in manifest. Processing data from start_date
-[0m04:05:08  04:05:08 + Snowplow: Processing data between '2025-09-01 00:00:00' and '2025-10-31 00:00:00' (snowplow_web)
-[0m04:05:08  3 of 29 OK created sql table model public_snowplow_manifest_scratch.snowplow_web_base_new_event_limits  [[32m02000 1[0m in 0.33s]
-[0m04:05:08  4 of 29 START sql incremental model public_snowplow_manifest_snowplow_manifest.snowplow_web_base_sessions_lifecycle_manifest  [RUN]
-[0m04:05:08  4 of 29 ERROR creating sql incremental model public_snowplow_manifest_snowplow_manifest.snowplow_web_base_sessions_lifecycle_manifest  [[31mERROR[0m in 0.13s]
-[0m04:05:08  5 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_base_sessions_this_run  [[33mSKIP[0m]
-[0m04:05:08  6 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_base_events_this_run  [[33mSKIP[0m]
-[0m04:05:08  7 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_consent_events_this_run  [[33mSKIP[0m]
-[0m04:05:08  8 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_pv_engaged_time  [[33mSKIP[0m]
-[0m04:05:08  9 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_pv_scroll_depth  [[33mSKIP[0m]
-[0m04:05:08  10 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_sessions_this_run  [[33mSKIP[0m]
-[0m04:05:08  11 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_user_mapping  [[33mSKIP[0m]
-[0m04:05:08  12 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_vital_events_this_run  [[33mSKIP[0m]
-[0m04:05:08  13 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_consent_log  [[33mSKIP[0m]
-[0m04:05:08  14 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_page_views_this_run  [[33mSKIP[0m]
-[0m04:05:08  15 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_sessions .. [[33mSKIP[0m]
-[0m04:05:08  16 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_vitals_this_run  [[33mSKIP[0m]
-[0m04:05:08  17 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_consent_cmp_stats  [[33mSKIP[0m]
-[0m04:05:08  18 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_consent_versions  [[33mSKIP[0m]
-[0m04:05:08  19 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_page_views  [[33mSKIP[0m]
-[0m04:05:08  20 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_users_sessions_this_run  [[33mSKIP[0m]
-[0m04:05:08  21 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_vitals .... [[33mSKIP[0m]
-[0m04:05:08  22 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_consent_users  [[33mSKIP[0m]
-[0m04:05:08  23 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_users_aggs  [[33mSKIP[0m]
-[0m04:05:08  24 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_vital_measurements  [[33mSKIP[0m]
-[0m04:05:08  25 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_consent_scope_status  [[33mSKIP[0m]
-[0m04:05:08  26 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_consent_totals  [[33mSKIP[0m]
-[0m04:05:08  27 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_users_lasts  [[33mSKIP[0m]
-[0m04:05:08  28 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_users_this_run  [[33mSKIP[0m]
-[0m04:05:08  29 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_users ..... [[33mSKIP[0m]
-[0m04:05:08  
-[0m04:05:08  1 of 1 START hook: snowplow_web.on-run-end.0 ................................... [RUN]
-[0m04:05:08  1 of 1 OK hook: snowplow_web.on-run-end.0 ...................................... [[32mOK[0m in 0.02s]
-[0m04:05:08  
-[0m04:05:08  Finished running 11 incremental models, 2 project hooks, 18 table models in 0 hours 0 minutes and 1.68 seconds (1.68s).
-[0m04:05:08  
-[0m04:05:08  [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
-[0m04:05:08  
-[0m04:05:08    Database Error in model snowplow_web_base_sessions_lifecycle_manifest (models/base/manifest/snowplow_web_base_sessions_lifecycle_manifest.sql)
+[0m04:04:42  Running with dbt=1.9.8
+[0m04:04:43  Registered adapter: snowflake=1.9.1
+[0m04:04:44  Found 29 models, 120 data tests, 3 seeds, 2 operations, 8 sources, 768 macros
+[0m04:04:44  
+[0m04:04:44  Concurrency: 4 threads (target='embucket')
+[0m04:04:44  
+[0m04:04:44  1 of 1 START hook: snowplow_web.on-run-start.0 ................................. [RUN]
+[0m04:04:44  1 of 1 OK hook: snowplow_web.on-run-start.0 .................................... [[32mOK[0m in 0.02s]
+[0m04:04:44  
+[0m04:04:44  1 of 29 START sql incremental model public_snowplow_manifest_snowplow_manifest.snowplow_web_base_quarantined_sessions  [RUN]
+[0m04:04:44  2 of 29 START sql incremental model public_snowplow_manifest_snowplow_manifest.snowplow_web_incremental_manifest  [RUN]
+[0m04:04:45  2 of 29 OK created sql incremental model public_snowplow_manifest_snowplow_manifest.snowplow_web_incremental_manifest  [[32m02000 1[0m in 0.44s]
+[0m04:04:45  1 of 29 OK created sql incremental model public_snowplow_manifest_snowplow_manifest.snowplow_web_base_quarantined_sessions  [[32m02000 1[0m in 0.44s]
+[0m04:04:45  3 of 29 START sql table model public_snowplow_manifest_scratch.snowplow_web_base_new_event_limits  [RUN]
+[0m04:04:45  04:04:45 + Snowplow: No data in manifest. Processing data from start_date
+[0m04:04:45  04:04:45 + Snowplow: Processing data between '2025-09-01 00:00:00' and '2025-10-31 00:00:00' (snowplow_web)
+[0m04:04:45  3 of 29 OK created sql table model public_snowplow_manifest_scratch.snowplow_web_base_new_event_limits  [[32m02000 1[0m in 0.36s]
+[0m04:04:45  4 of 29 START sql incremental model public_snowplow_manifest_snowplow_manifest.snowplow_web_base_sessions_lifecycle_manifest  [RUN]
+[0m04:04:45  4 of 29 ERROR creating sql incremental model public_snowplow_manifest_snowplow_manifest.snowplow_web_base_sessions_lifecycle_manifest  [[31mERROR[0m in 0.16s]
+[0m04:04:45  5 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_base_sessions_this_run  [[33mSKIP[0m]
+[0m04:04:45  6 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_base_events_this_run  [[33mSKIP[0m]
+[0m04:04:45  7 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_consent_events_this_run  [[33mSKIP[0m]
+[0m04:04:45  8 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_pv_engaged_time  [[33mSKIP[0m]
+[0m04:04:45  9 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_pv_scroll_depth  [[33mSKIP[0m]
+[0m04:04:45  10 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_sessions_this_run  [[33mSKIP[0m]
+[0m04:04:45  11 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_user_mapping  [[33mSKIP[0m]
+[0m04:04:45  12 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_vital_events_this_run  [[33mSKIP[0m]
+[0m04:04:45  13 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_consent_log  [[33mSKIP[0m]
+[0m04:04:45  14 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_page_views_this_run  [[33mSKIP[0m]
+[0m04:04:45  15 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_sessions .. [[33mSKIP[0m]
+[0m04:04:45  16 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_vitals_this_run  [[33mSKIP[0m]
+[0m04:04:45  17 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_consent_cmp_stats  [[33mSKIP[0m]
+[0m04:04:45  18 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_consent_versions  [[33mSKIP[0m]
+[0m04:04:45  19 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_page_views  [[33mSKIP[0m]
+[0m04:04:45  20 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_users_sessions_this_run  [[33mSKIP[0m]
+[0m04:04:45  21 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_vitals .... [[33mSKIP[0m]
+[0m04:04:45  22 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_consent_users  [[33mSKIP[0m]
+[0m04:04:45  23 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_users_aggs  [[33mSKIP[0m]
+[0m04:04:45  24 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_vital_measurements  [[33mSKIP[0m]
+[0m04:04:45  25 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_consent_scope_status  [[33mSKIP[0m]
+[0m04:04:45  26 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_consent_totals  [[33mSKIP[0m]
+[0m04:04:45  27 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_users_lasts  [[33mSKIP[0m]
+[0m04:04:45  28 of 29 SKIP relation public_snowplow_manifest_scratch.snowplow_web_users_this_run  [[33mSKIP[0m]
+[0m04:04:45  29 of 29 SKIP relation public_snowplow_manifest_derived.snowplow_web_users ..... [[33mSKIP[0m]
+[0m04:04:45  
+[0m04:04:45  1 of 1 START hook: snowplow_web.on-run-end.0 ................................... [RUN]
+[0m04:04:45  1 of 1 OK hook: snowplow_web.on-run-end.0 ...................................... [[32mOK[0m in 0.02s]
+[0m04:04:45  
+[0m04:04:45  Finished running 11 incremental models, 2 project hooks, 18 table models in 0 hours 0 minutes and 1.70 seconds (1.70s).
+[0m04:04:45  
+[0m04:04:45  [31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+[0m04:04:45  
+[0m04:04:45    Database Error in model snowplow_web_base_sessions_lifecycle_manifest (models/base/manifest/snowplow_web_base_sessions_lifecycle_manifest.sql)
   002003 (02000): SQL compilation error: error line 1 at position 425
   table 'embucket.public_snowplow_manifest.events' not found
   compiled code at target/run/snowplow_web/models/base/manifest/snowplow_web_base_sessions_lifecycle_manifest.sql
-[0m04:05:08  
-[0m04:05:08  Done. PASS=5 WARN=0 ERROR=1 SKIP=25 TOTAL=31
+[0m04:04:45  
+[0m04:04:45  Done. PASS=5 WARN=0 ERROR=1 SKIP=25 TOTAL=31
